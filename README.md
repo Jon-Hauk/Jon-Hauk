@@ -60,6 +60,17 @@ pipeline scores only (Alberta item content stays private): machine-scored
 results published in-repo. Caveat from the repo: public forms may be in training
 data; one run per form; not an unseen-problem claim.
 
+**[Collect-Diagnostics](https://github.com/Jon-Hauk/Collect-Diagnostics)** —
+single-file, read-only Windows 10/11 diagnostic collector for async
+troubleshooting. Built-in PowerShell 5.1, no modules, no admin required.
+**21/21 Pester tests** in CI; live runs clean on Windows 11 as standard user
+and admin; `-Redact` leak scan found 0 leaks. Windows 10 not yet verified live.
+
+**[file-triage-demo](https://github.com/Jon-Hauk/file-triage-demo)** — scans a
+folder of copied files read-only and explains in plain English which won't
+open, why, and the safe next step (wrong extension, empty stubs, cut-off
+transfers, password-locked). Synthetic data only; sample report in-repo.
+
 ---
 
 #### Live
@@ -86,9 +97,16 @@ cannot bypass the daily cap.
   ports — checked against the compiled filter, not the console success toast.
   [ADRs 0002–0004](https://github.com/Jon-Hauk/engineering-records/tree/main/adr).
 - **genai** — local GPU + cloud image/video SDK; uv-locked; 44 tests; confirmation
-  gate on spend.
+  gate on spend. No public write-up yet.
 - **ESP32-S3 HID** — boots locked; arms on deliberate hold; re-locks when a USB
-  host appears.
+  host appears. No public write-up yet.
+
+---
+
+#### Work with me
+
+Taking scoped, fixed-price work for small businesses: read-only diagnostics,
+security posture reviews, and automation. Edmonton or remote.
 
 ---
 
