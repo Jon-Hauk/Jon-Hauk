@@ -27,7 +27,7 @@ the cent; CI checks the sample data regenerates byte-for-byte. Synthetic data
 only.
 
 **[fieldkit](https://github.com/Jon-Hauk/fieldkit)** — read-only Windows/Linux
-diagnostics for client engagements. One command, one report; nothing installed
+diagnostics for troubleshooting. One command, one report; nothing installed
 or modified on the target. Windows: 42 checks on PowerShell 5.1. Linux: stdlib
 Python 3.8+, 19 findings, **146 tests in CI** (verified 2026-09-11); container
 checks run against a live Docker daemon in CI. Unreadable controls report
